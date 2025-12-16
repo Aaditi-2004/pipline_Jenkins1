@@ -5,7 +5,7 @@ pipeline {
 
         stage('Checkout Code') {
             steps {
-                git branch: 'master', url: 'https://github.com/Aaditi-2004/pipline_Jenkins1.git'
+                git branch: 'main', url: 'https://github.com/Aaditi-2004/pipline_Jenkins1.git'
             }
         }
 
@@ -56,6 +56,7 @@ pipeline {
         }
     }
 }
+
 
 
 
